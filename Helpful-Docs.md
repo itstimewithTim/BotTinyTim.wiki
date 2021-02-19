@@ -1,0 +1,1 @@
+* When creating embeds, I found this [Embed Visualizer](https://leovoel.github.io/embed-visualizer/) very useful to reference.
