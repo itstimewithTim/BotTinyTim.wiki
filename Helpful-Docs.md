@@ -1,1 +1,1 @@
-* When creating embeds, I found this [Embed Visualizer](https://leovoel.github.io/embed-visualizer/) very useful to reference.
+* When creating embeds, I found this [Embed Builder](https://embedbuilder.nadekobot.me/) and this [Embed Visualizer](https://leovoel.github.io/embed-visualizer/) very useful to reference.
